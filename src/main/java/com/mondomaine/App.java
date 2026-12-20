@@ -8,3 +8,4 @@ public class App {
         System.out.println("Hello World!");
     }
 }
+// Test du declenchement automatique Jenkins
