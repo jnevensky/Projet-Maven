@@ -8,5 +8,4 @@ public class App {
         System.out.println("Hello World!");
     }
 }
-ERREUR_VOLONTAIRE
 // Test du declenchement automatique Jenkins
